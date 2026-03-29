@@ -10,9 +10,7 @@ body {
   color: white;
   font-family: system-ui;
 
-  background: url("images/hero-bg.jpg");
-  background-size: contain;
-  background-position: top;
+  background: url("images/hero-bg.webp") no-repeat center top;
 }
 .container {
   max-width: 1200px;
